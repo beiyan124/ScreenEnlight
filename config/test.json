@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "app": "ScreenEnlight",
+  "profiles": [
+    {
+      "id": "edid:EXAMPLE0000000001",
+      "label": "Example Monitor 1920x1080@75Hz",
+      "match": {
+        "edid_sha1": "EXAMPLE0000000001",
+        "mfg": "EXM",
+        "product": "0001"
+      },
+      "native": { "w": 1920, "h": 1080, "hz": 75 },
+      "defects": [
+        {
+          "x": 960,
+          "y": 540,
+          "cls": "stuck_on",
+          "k": [1.0, 0.03, 1.0],
+          "L": [0.0, 214.0, 0.0],
+          "kernel": "auto",
+          "patch": 5,
+          "theta": 0.25,
+          "enabled": true,
+          "note": "联调用的假坏点"
+        }
+      ]
+    }
+  ],
+  "runtime": {
+    "fps_cap": 75,
+    "idle_after_ms": 400,
+    "idle_fps": 8,
+    "cluster_max": 256,
+    "pause_on_fullscreen": true
+  }
+}

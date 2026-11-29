@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# 运行时产物（含个人显示器信息，不要提交）
+logs/
+config/defects.json
+config/grayscale.json
+config/mapping.json
+config/*.tmp
+
+# 系统
+.DS_Store
+Thumbs.db
+
+# WorkBuddy 内部工作日志（含本机硬件信息与过程记录，不要提交）
+.workbuddy/
